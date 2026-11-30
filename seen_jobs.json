@@ -1561,6 +1561,11 @@
   "oracle|351502",
   "oracle|351677",
   "oracle|351678",
+  "oracle|351823",
+  "oracle|351825",
+  "oracle|351827",
+  "oracle|351829",
+  "oracle|351866",
   "paypal|/job/Bangalore-Karnataka-India/Senior-Software-Engineer---Fullstack_R0139037-1",
   "paypal|/job/Bangalore-Karnataka-India/Software-Engineer---Backend--Java-_R0138270-1",
   "paypal|/job/Bangalore-Karnataka-India/Software-Engineer--Web_R0138963-1",
@@ -1603,6 +1608,7 @@
   "salesforce|/job/India---Bangalore/Software-Engineering-PMTS--Full-Stack-_JR368588-1",
   "salesforce|/job/India---Hyderabad/Assurance-Engineering-Platform-Developer-SMTS---LMTS_JR366292",
   "salesforce|/job/India---Hyderabad/Data-Engineering-MTS-SMTS---ETL_JR364390",
+  "salesforce|/job/India---Hyderabad/MTS-SMTS-LMTS--Software-Engineer_JR345413",
   "salesforce|/job/India---Hyderabad/Software-Engineering--Mulesoft--MTS-SMTS_JR364389",
   "salesforce|/job/India---Hyderabad/Software-Engineering-MTS_JR338172-1",
   "salesforce|/job/India---Hyderabad/Software-Engineering-MTS_JR363864",
@@ -1940,7 +1946,7 @@
   "Adobe": 3,
   "Groww": 0,
   "Meesho": 0,
-  "Salesforce": 3,
+  "Salesforce": 0,
   "Oracle": 0,
   "Zeta": 0,
   "Workday": 3,
@@ -2329,10 +2335,7 @@
   "zinier|sde2javajeebackendfullstackdevelopment|blr"
  ],
  "cfg": "97687c30913b",
- "agg_cursor": 27,
- "last_hb": 1795957160.4705331,
- "alerts": [
-  1795957160.4705331,
-  1795957160.4705331
- ]
+ "agg_cursor": 39,
+ "last_hb": 1796071881.284455,
+ "alerts": []
 }
