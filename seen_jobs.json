@@ -1719,7 +1719,15 @@
   "target|/job/L4-Manyata-Embassy-Business-Park-Racenahali--Nagawara-Villages-Outer-Ring-Rd-Bangalore-540065/Engineer---Backend-with-Gen-Ai_R0000479586",
   "target|/job/Tower-02-Manyata-Embassy-Business-Park-Racenahali--Nagawara-Villages-Outer-Ring-Rd-Bangalore-540065/Lead-Engineer--Backend_R0000387028",
   "target|/job/Tower-02-Manyata-Embassy-Business-Park-Racenahali--Nagawara-Villages-Outer-Ring-Rd-Bangalore-540065/Sr-Engineer--Backend_R0000387032",
+  "vmwarebroadcom|/job/IND-Bangalore-Electronic-City---S1/BackEnd-Physical-Design-Engineer_R028094",
+  "vmwarebroadcom|/job/IND-Bangalore-Electronic-City---S1/BackEnd-Physical-Design-Engineer_R028095",
+  "vmwarebroadcom|/job/IND-Bangalore-Electronic-City---S1/BackEnd-Physical-Design-Engineer_R028096",
+  "vmwarebroadcom|/job/IND-Bangalore-Electronic-City---S1/BackEnd-Physical-Design-Engineer_R028097",
   "vmwarebroadcom|/job/IND-Bangalore-Electronic-City---S1/Backend-Physical-Design-Engineer_R027663",
+  "vmwarebroadcom|/job/IND-Bangalore-Electronic-City---S1/Backend-Physical-Design-Engineer_R028113",
+  "vmwarebroadcom|/job/IND-Bangalore-Electronic-City---S1/Backend-Physical-Design-Engineer_R028114",
+  "vmwarebroadcom|/job/IND-Bangalore-Electronic-City---S1/Backend-Physical-Design-Engineer_R028115",
+  "vmwarebroadcom|/job/IND-Bangalore-Electronic-City---S1/Backend-Physical-Design-Engineer_R028116",
   "vmwarebroadcom|/job/IND-Bangalore-Kalyani-Vista-II/Software-Engineer_R027060-7",
   "vmwarebroadcom|/job/IND-Bangalore-Kalyani-Vista-II/Software-Engineer_R027061",
   "vmwarebroadcom|/job/IND-Hyderabad-115-IT-Park-Area/Senior-Application-Engineer_R027730",
@@ -2047,7 +2055,7 @@
   "Oracle": 0,
   "Zeta": 0,
   "Workday": 3,
-  "PayPal": 0,
+  "PayPal": 1,
   "Mastercard": 3,
   "Target": 3,
   "Lowe's": 3,
@@ -2058,7 +2066,7 @@
   "Stripe": 0,
   "Cred": 0,
   "Microsoft": 0,
-  "VMware/Broadcom": 3,
+  "VMware/Broadcom": 0,
   "Slice": 0,
   "Graviton Research": 0,
   "Tower Research": 0,
@@ -2454,11 +2462,7 @@
   "zinier|sde2javajeebackendfullstackdevelopment|blr"
  ],
  "cfg": "97687c30913b",
- "agg_cursor": 37,
+ "agg_cursor": 49,
  "last_hb": 1796520642.8942704,
- "alerts": [
-  1796489462.5949783,
-  1796489462.5949783,
-  1796489462.5949783
- ]
+ "alerts": []
 }
