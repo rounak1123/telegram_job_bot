@@ -652,6 +652,7 @@
   "agg_9356276eae3a8331",
   "agg_9380cd727826fd63",
   "agg_93bbed9f88d6395e",
+  "agg_93d1c7cf3af6fbe0",
   "agg_93ec61f8c6299e02",
   "agg_93f687bd71847044",
   "agg_9464ef46c99225c1",
@@ -1365,6 +1366,7 @@
   "amazon|10626978",
   "amazon|10627524",
   "amazon|10628058",
+  "amazon|10628367",
   "amazon|10631343",
   "amazon|10631614",
   "amazon|3120411",
@@ -2235,7 +2237,7 @@
   "Databricks": 0,
   "Stripe": 0,
   "Cred": 0,
-  "Microsoft": 0,
+  "Microsoft": 1,
   "VMware/Broadcom": 3,
   "Slice": 0,
   "Graviton Research": 0,
@@ -2664,7 +2666,7 @@
   "zinier|sde2javajeebackendfullstackdevelopment|blr"
  ],
  "cfg": "97687c30913b",
- "agg_cursor": 24,
+ "agg_cursor": 36,
  "last_hb": 1797566327.9233556,
  "alerts": [
   1797519253.712668,
