@@ -2287,13 +2287,13 @@
   "Target": 3,
   "Lowe's": 3,
   "JPMorgan Chase": 0,
-  "Wells Fargo": 2,
+  "Wells Fargo": 3,
   "Google": 0,
   "Databricks": 0,
   "Stripe": 0,
   "Cred": 0,
   "Microsoft": 0,
-  "VMware/Broadcom": 3,
+  "VMware/Broadcom": 0,
   "Slice": 0,
   "Graviton Research": 0,
   "Tower Research": 0,
@@ -2725,7 +2725,7 @@
   "zinier|sde2javajeebackendfullstackdevelopment|blr"
  ],
  "cfg": "97687c30913b",
- "agg_cursor": 35,
+ "agg_cursor": 47,
  "last_hb": 1797760655.007357,
  "alerts": []
 }
