@@ -52,6 +52,7 @@
   "agg_09aace7d1127a1b5",
   "agg_0a0050e5b2b971aa",
   "agg_0a4bdffefdb1a2a0",
+  "agg_0a52c7dfaaefce8b",
   "agg_0af1bc82657ad9d0",
   "agg_0b0510a828f87843",
   "agg_0b73f492235dc454",
@@ -434,6 +435,7 @@
   "agg_593e35626fde8382",
   "agg_594d41e23332f8c0",
   "agg_59704f79c7a16888",
+  "agg_598b829ff6ac2db0",
   "agg_598c5af8b1d4035b",
   "agg_59d8fdb6d675ac22",
   "agg_59daf2065c2b89ad",
@@ -579,6 +581,8 @@
   "agg_7712764aa387f0ab",
   "agg_7732ca8af911e5d8",
   "agg_773761f61f14927e",
+  "agg_776255cc3e3e45e5",
+  "agg_77ed0b6378c34a51",
   "agg_78b7625a98af30f0",
   "agg_78f527dceb857e8f",
   "agg_790e8d36a0c7cc7b",
@@ -809,6 +813,7 @@
   "agg_a6f2e1174125db18",
   "agg_a71745db68dd3e5d",
   "agg_a74c5673809d1ecc",
+  "agg_a7ba02629b5bffb1",
   "agg_a7c71f3507ace4ea",
   "agg_a7e4c99b55473817",
   "agg_a83c3114ef9f0637",
@@ -2789,6 +2794,7 @@
   "texasinstruments|javabackenddeveloperspringbootexp46yearsbangaloreonsitefulltime|blr",
   "texasinstruments|javabackenddeveloper|blr",
   "texasinstruments|javabackendengineerhospitalmanagementsystems|blr",
+  "texasinstruments|javadeveloperai5yrsbangalore|blr",
   "texasinstruments|javadeveloperbanking|blr",
   "texasinstruments|javadeveloperjavaspringbootmicroservices|blr",
   "texasinstruments|javadevelopermsb|blr",
@@ -2850,7 +2856,9 @@
   "zinier|sde2javajeebackendfullstackdevelopment|blr"
  ],
  "cfg": "97687c30913b",
- "agg_cursor": 47,
+ "agg_cursor": 4,
  "last_hb": 1798315081.743513,
- "alerts": []
+ "alerts": [
+  1798327582.263415
+ ]
 }
