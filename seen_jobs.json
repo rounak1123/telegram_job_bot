@@ -2387,7 +2387,7 @@
   "Amazon": 0,
   "Goldman Sachs": 0,
   "Morgan Stanley": 0,
-  "Adobe": 2,
+  "Adobe": 3,
   "Groww": 0,
   "Meesho": 0,
   "Salesforce": 0,
@@ -2405,7 +2405,7 @@
   "Stripe": 0,
   "Cred": 0,
   "Microsoft": 0,
-  "VMware/Broadcom": 2,
+  "VMware/Broadcom": 3,
   "Slice": 0,
   "Graviton Research": 0,
   "Tower Research": 0,
@@ -2850,7 +2850,7 @@
   "zinier|sde2javajeebackendfullstackdevelopment|blr"
  ],
  "cfg": "97687c30913b",
- "agg_cursor": 35,
- "last_hb": 1798212635.803074,
+ "agg_cursor": 47,
+ "last_hb": 1798315081.743513,
  "alerts": []
 }
