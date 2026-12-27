@@ -2393,18 +2393,18 @@
   "Amazon": 0,
   "Goldman Sachs": 0,
   "Morgan Stanley": 0,
-  "Adobe": 3,
+  "Adobe": 0,
   "Groww": 0,
   "Meesho": 0,
   "Salesforce": 0,
   "Oracle": 0,
   "Zeta": 0,
   "Workday": 3,
-  "PayPal": 1,
+  "PayPal": 0,
   "Mastercard": 3,
   "Target": 3,
-  "Lowe's": 3,
-  "JPMorgan Chase": 1,
+  "Lowe's": 0,
+  "JPMorgan Chase": 2,
   "Wells Fargo": 3,
   "Google": 0,
   "Databricks": 0,
@@ -2857,8 +2857,8 @@
   "zinier|sde2javajeebackendfullstackdevelopment|blr"
  ],
  "cfg": "97687c30913b",
- "agg_cursor": 28,
- "last_hb": 1798315081.743513,
+ "agg_cursor": 40,
+ "last_hb": 1798403001.6747344,
  "alerts": [
   1798327582.263415
  ]
