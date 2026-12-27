@@ -1677,6 +1677,7 @@
   "jpmorganchase|210814704",
   "jpmorganchase|210818649",
   "jpmorganchase|210818666",
+  "jpmorganchase|210819225",
   "lowes|/job/Bengaluru/Associate-Software-Engineer_JR-02622621",
   "lowes|/job/Bengaluru/Associate-Software-Engineer_JR-02622622",
   "lowes|/job/Bengaluru/Associate-Software-Engineer_JR-02707305",
@@ -2399,11 +2400,11 @@
   "Oracle": 0,
   "Zeta": 0,
   "Workday": 3,
-  "PayPal": 3,
+  "PayPal": 0,
   "Mastercard": 3,
   "Target": 3,
   "Lowe's": 3,
-  "JPMorgan Chase": 3,
+  "JPMorgan Chase": 0,
   "Wells Fargo": 3,
   "Google": 0,
   "Databricks": 0,
@@ -2856,7 +2857,7 @@
   "zinier|sde2javajeebackendfullstackdevelopment|blr"
  ],
  "cfg": "97687c30913b",
- "agg_cursor": 4,
+ "agg_cursor": 16,
  "last_hb": 1798315081.743513,
  "alerts": [
   1798327582.263415
