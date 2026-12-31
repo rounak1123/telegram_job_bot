@@ -2029,6 +2029,7 @@
   "paypal|/job/Bangalore-Karnataka-India/Software-Engineer---Backend--Java-_R0138270-1",
   "paypal|/job/Bangalore-Karnataka-India/Software-Engineer--Web_R0138963-1",
   "paypal|/job/Bangalore-Karnataka-India/Software-Engineer_R0138283",
+  "paypal|/job/Bangalore-Karnataka-India/Software-Engineer_R0138466",
   "paypal|/job/Bangalore-Karnataka-India/Software-Engineer_R0138600",
   "paypal|/job/Bangalore-Karnataka-India/Software-Engineer_R0138639",
   "paypal|/job/Bangalore-Karnataka-India/Software-Engineer_R0139513",
@@ -2445,7 +2446,7 @@
   "Oracle": 0,
   "Zeta": 0,
   "Workday": 3,
-  "PayPal": 3,
+  "PayPal": 0,
   "Mastercard": 3,
   "Target": 3,
   "Lowe's": 3,
@@ -2908,7 +2909,7 @@
   "zinier|sde2javajeebackendfullstackdevelopment|blr"
  ],
  "cfg": "97687c30913b",
- "agg_cursor": 30,
+ "agg_cursor": 42,
  "last_hb": 1798630514.242744,
  "alerts": [
   1798630514.242744
